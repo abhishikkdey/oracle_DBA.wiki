@@ -33,4 +33,8 @@
 6. Long list all directory and files with hidden directory & files
 <img width="1295" height="214" alt="image" src="https://github.com/user-attachments/assets/38cdcc2c-d0a7-43f1-b96a-dba0d934c1fa" />
 
+Rename <mylist> to <mylist.old>
+
+
+
 
