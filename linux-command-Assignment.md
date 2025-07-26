@@ -18,3 +18,7 @@
 
 <img width="382" height="51" alt="image" src="https://github.com/user-attachments/assets/3086fffc-f19c-4a3e-af02-de2c7f2348dd" />
 
+Long list all directory and files with hidden directory & files
+<img width="1295" height="214" alt="image" src="https://github.com/user-attachments/assets/38cdcc2c-d0a7-43f1-b96a-dba0d934c1fa" />
+
+
