@@ -10,3 +10,6 @@
 
 <img width="382" height="28" alt="image" src="https://github.com/user-attachments/assets/983364b5-2a13-497b-9cb2-4863d4b89e7d" />
 
+4. Create a directory with your first name
+
+<img width="414" height="26" alt="image" src="https://github.com/user-attachments/assets/751a5aae-332f-4daf-8947-485a373dfeb7" />
