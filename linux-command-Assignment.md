@@ -1,3 +1,12 @@
 1.Find your current path
 
 <img width="428" height="93" alt="image" src="https://github.com/user-attachments/assets/fd507307-789f-45e8-89ec-a6a0161dd36b" />
+
+2. By entering one command change your path to “/”
+
+<img width="463" height="45" alt="image" src="https://github.com/user-attachments/assets/5d2a3143-910f-48f1-bbba-94558b39fbdc" />
+
+3. Again change your path to “/home/ec2-user”
+
+<img width="382" height="28" alt="image" src="https://github.com/user-attachments/assets/983364b5-2a13-497b-9cb2-4863d4b89e7d" />
+
