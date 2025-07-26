@@ -16,6 +16,18 @@
 
 5. Create a directory along with sub directory( Parent Directory : <your last name> sub directory <sha>
 
+8. Redirect long list of / mount point to your <first name > directory which you had created with a file name <mylist>.
+9. Copy <mylist> to <mynewlist>
+
+<img width="371" height="49" alt="image" src="https://github.com/user-attachments/assets/424d6fc9-b76d-48fa-8d66-932655068419" />
+<img width="395" height="67" alt="image" src="https://github.com/user-attachments/assets/75bec708-4fe4-4dc5-b4af-73123d7332b0" />
+<img width="464" height="21" alt="image" src="https://github.com/user-attachments/assets/1d828632-3df0-4628-ba08-581f0c25c737" />
+<img width="543" height="365" alt="image" src="https://github.com/user-attachments/assets/6b7e71ed-022c-497e-88be-9cdf6c1b14a2" />
+
+
+
+
+
 <img width="382" height="51" alt="image" src="https://github.com/user-attachments/assets/3086fffc-f19c-4a3e-af02-de2c7f2348dd" />
 
 6. Long list all directory and files with hidden directory & files
