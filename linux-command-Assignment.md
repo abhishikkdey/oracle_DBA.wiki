@@ -13,3 +13,8 @@
 4. Create a directory with your first name
 
 <img width="414" height="26" alt="image" src="https://github.com/user-attachments/assets/751a5aae-332f-4daf-8947-485a373dfeb7" />
+
+5. Create a directory along with sub directory( Parent Directory : <your last name> sub directory <sha>
+
+<img width="382" height="51" alt="image" src="https://github.com/user-attachments/assets/3086fffc-f19c-4a3e-af02-de2c7f2348dd" />
+
