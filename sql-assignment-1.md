@@ -49,7 +49,7 @@ Display employees having First Name start with ‘P’ and working in department
  selet first_name, last_name, department_id from employees where first_name like 'P%' and department_id = 80;
 
 Show the full name (first + last name) of each employee. 
- select first_name, last_name from employees where department_id = 50;
+ select first_name||' '|| last_name from employees where department_id = 50;
 
 List employees where the salary is between 3000 and 6000. 
 select first_name, last_name, salary from employees where salary>=3000 and salary<=6000;
