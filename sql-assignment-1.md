@@ -8,31 +8,8 @@ Retrieve the first and last names of all employees.
 Show all employees whose salary greater then 4000 or less then 14000.
 SQL> select first_name,last_name, salary from employees where salary >4000 or salary <14000;
 
-FIRST_NAME           LAST_NAME                SALARY
--------------------- -------------------- ----------
-Steven               King                      24000
-Neena                Kochhar                   17000
-Lex                  De Haan                   17000
-Alexander            Hunold                     9000
-Bruce                Ernst                      6000
-David                Austin                     4800
-Valli                Pataballa                  4800
-Diana                Lorentz                    4200
-Nancy                Greenberg                 12008
-Daniel               Faviet                     9000
-John                 Chen                       8200
-Ismael               Sciarra                    7700
-Jose Manuel          Urman                      7800
-Luis                 Popp                       6900
-Den                  Raphaely                  11000
-Alexander            Khoo                       3100
-Shelli               Baida                      2900
-Sigal                Tobias                     2800
-Guy                  Himuro                     2600
-Karen                Colmenares                 2500
-Matthew              Weiss                      8000
-Adam                 Fripp                      8200
-Payam                Kaufling                   7900
+<img width="767" height="386" alt="image" src="https://github.com/user-attachments/assets/e05f286e-0f11-41fd-a362-29d5349caf99" />
+
 •
 List employees whose salary is greater than 5000.
 <img width="601" height="334" alt="image" src="https://github.com/user-attachments/assets/012189d4-8d09-4886-9ec7-26dc921cb6d3" />
