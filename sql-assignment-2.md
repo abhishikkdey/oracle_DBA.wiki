@@ -16,4 +16,4 @@ Find the highest salary in the Employee Table.
 <img width="403" height="125" alt="image" src="https://github.com/user-attachments/assets/476cbfdc-5c11-4eb4-996f-5aee5d108d80" />
 Find the lowest salary in the Employee Table.
 <img width="373" height="112" alt="image" src="https://github.com/user-attachments/assets/571cdff9-408d-4abc-bd2f-e40c73fdc392" />
-
+Display the total salary paid to all employees.
