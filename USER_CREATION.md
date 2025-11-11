@@ -187,3 +187,6 @@ EMPNO ENAME      JOB	       MGR HIREDATE	    SAL       COMM     DEPTNO
 
 14 rows selected.
 
+revoke ROLE1 from sha_1;
+
+Revoke succeeded.
