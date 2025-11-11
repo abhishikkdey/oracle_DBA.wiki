@@ -148,4 +148,8 @@ SQL> desc role_tab_privs;
  COMMON 					    VARCHAR2(3)
  INHERITED					    VARCHAR2(3)
 
-
+SQL> select ROLE,OWNER,TABLE_NAME,PRIVILEGE,GRANTABLE from role_tab_privs where role='ROLE1';
+ROLE		OWNER		TABLE_NAME	     PRIVILEGE	     GRANTABLE
+--------------- --------------- -------------------- --------------- ----------
+ROLE1		SCOTT		EMP		     UPDATE	     NO
+ROLE1		SCOTT		EMP		     SELECT	     NO
