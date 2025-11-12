@@ -190,3 +190,11 @@ EMPNO ENAME      JOB	       MGR HIREDATE	    SAL       COMM     DEPTNO
 revoke ROLE1 from sha_1;
 
 Revoke succeeded.
+
+SQL> create profile profile_1 limit failed_login_attempts 5 inactive_account_time 60;
+
+Profile created.
+
+SQL> alter user ad1 profile profile_1;
+
+User altered.
